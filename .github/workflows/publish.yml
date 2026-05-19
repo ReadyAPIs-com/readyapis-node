@@ -1,0 +1,35 @@
+name: Publish to npm
+
+# Triggered when you push a tag matching v*.*.*. The job builds, runs
+# the smoke test, then publishes via npm OIDC trusted-publisher
+# (no NPM_TOKEN secret needed once trusted-publisher is configured on
+# the npm side: https://docs.npmjs.com/trusted-publishers).
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      # Required by the npm trusted-publisher OIDC exchange + provenance.
+      id-token: write
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          registry-url: "https://registry.npmjs.org"
+      - name: Smoke test
+        run: node test/smoke.js
+      - name: Publish
+        # `--provenance` attaches a sigstore-signed provenance attestation
+        # that ties the published artifact to this exact GitHub Actions
+        # run. Visible on the npm package page under "Provenance".
+        run: npm publish --access public --provenance

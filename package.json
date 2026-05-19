@@ -1,0 +1,43 @@
+{
+  "name": "readyapis",
+  "version": "0.1.2",
+  "type": "module",
+  "description": "Get started with Ready APIs in one command. Scaffolds a runnable starter for geo, tax, fx, email, calendar, and intel endpoints.",
+  "bin": {
+    "readyapis": "bin/index.js"
+  },
+  "scripts": {
+    "start": "node bin/index.js",
+    "test": "node test/smoke.js"
+  },
+  "keywords": [
+    "readyapis",
+    "api",
+    "cli",
+    "starter",
+    "geo",
+    "tax",
+    "fx",
+    "mcp"
+  ],
+  "files": [
+    "bin",
+    "lib",
+    "templates",
+    "README.md"
+  ],
+  "author": "Ready APIs",
+  "license": "MIT",
+  "homepage": "https://readyapis.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ReadyAPIs-com/readyapis-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ReadyAPIs-com/readyapis-node/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "preferGlobal": true
+}
