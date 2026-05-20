@@ -1,6 +1,6 @@
 # Contributing to `readyapis-node`
 
-This is the **CLI** that scaffolds runnable Ready APIs starters (`npx readyapis init`) and verifies keys (`npx readyapis whoami`) — not a JavaScript SDK. If you're looking for a typed JS client, file an issue requesting one; demand will inform priority.
+This is the **CLI** that scaffolds runnable Ready APIs starters (`npx readyapis init`) and verifies keys (`npx readyapis whoami`) - not a JavaScript SDK. If you're looking for a typed JS client, file an issue requesting one; demand will inform priority.
 
 ## What lives in this repo
 
@@ -11,7 +11,7 @@ This is the **CLI** that scaffolds runnable Ready APIs starters (`npx readyapis 
 
 ## What does NOT live in this repo
 
-- API behavior, endpoint accuracy, rate limits, billing — see [readyapis.com/docs](https://readyapis.com/docs/getting-started)
+- API behavior, endpoint accuracy, rate limits, billing - see [readyapis.com/docs](https://readyapis.com/docs/getting-started)
 
 ## Filing an issue
 
@@ -37,7 +37,7 @@ PRs need:
 
 - Passing CI (test + lint)
 - A test covering the change
-- No new runtime dependencies (this package has zero on purpose — `npx` resolves it in under a second). Dev-dependencies are fine.
+- No new runtime dependencies (this package has zero on purpose - `npx` resolves it in under a second). Dev-dependencies are fine.
 
 ## Security
 

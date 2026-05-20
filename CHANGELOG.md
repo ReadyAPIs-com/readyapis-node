@@ -7,14 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.1.2] — 2026-05
+## [0.1.2] - 2026-05
 
 ### Added
 
 - Initial public release. Two-command surface: `readyapis init` (scaffolds
   a runnable starter file) and `readyapis whoami` (verifies your API key).
 - Init supports six APIs (geo, tax, fx, email, calendar, intel) across
-  three languages (node, python, curl) — eighteen starter templates total.
+  three languages (node, python, curl) - eighteen starter templates total.
 - Demo mode out of the box: starters run with no API key, hitting
   `/demo/api/v1/*` with allowlisted parameters.
 - Zero runtime dependencies. Pure Node 18+ standard library.

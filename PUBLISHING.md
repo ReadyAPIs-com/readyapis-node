@@ -3,7 +3,7 @@
 Releases are tag-driven. Pushing a `v*.*.*` tag triggers
 `.github/workflows/publish.yml`, which runs the smoke test and then
 publishes to npm via the trusted-publisher OIDC flow (no NPM_TOKEN
-secret needed — configured on the npm side).
+secret needed - configured on the npm side).
 
 The publish job also attaches a sigstore-signed provenance attestation
 (`npm publish --provenance`), so consumers can verify the published

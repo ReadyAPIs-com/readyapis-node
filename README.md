@@ -5,13 +5,13 @@
 [![Test](https://github.com/ReadyAPIs-com/readyapis-node/actions/workflows/test.yml/badge.svg)](https://github.com/ReadyAPIs-com/readyapis-node/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> Get started with [Ready APIs](https://readyapis.com) in one command — the curated data layer for products and AI agents.
+> Get started with [Ready APIs](https://readyapis.com) in one command - the curated data layer for products and AI agents.
 
 ```bash
 npx readyapis init
 ```
 
-Interactive starter that drops a runnable demo file in your current directory. Demo mode works without an API key. Pick from `geo`, `tax`, `fx`, `email`, `calendar`, or `intel` — and `node`, `python`, or `curl`.
+Interactive starter that drops a runnable demo file in your current directory. Demo mode works without an API key. Pick from `geo`, `tax`, `fx`, `email`, `calendar`, or `intel` - and `node`, `python`, or `curl`.
 
 ## Commands
 
@@ -33,7 +33,7 @@ Free tier: 1,000 credits/month. Get a key: <https://readyapis.com/register>.
 
 ## Zero dependencies
 
-This package has no runtime dependencies. Node 18+ built-ins only — `npx` resolves it in under a second.
+This package has no runtime dependencies. Node 18+ built-ins only - `npx` resolves it in under a second.
 
 ## License
 
