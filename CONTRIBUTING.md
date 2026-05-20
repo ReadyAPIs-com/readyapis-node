@@ -41,7 +41,7 @@ PRs need:
 
 ## Security
 
-Don't open public issues for security problems. Email `security@readyapis.com` directly.
+Don't open public issues for security problems. Email `support@readyapis.com` directly.
 
 ## License
 
